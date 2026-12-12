@@ -1,5 +1,5 @@
 # Django framework
-Django==5.2.18
+Django==5.2.20
 python-dotenv==1.2.4
 whitenoise==6.11.0
 geopy==2.5.0
