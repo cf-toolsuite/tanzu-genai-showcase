@@ -95,7 +95,7 @@ For detailed installation and setup instructions, see [DEVELOPMENT.md](docs/DEVE
 - [DEPLOYMENT.md](docs/DEPLOYMENT.md) - Deployment instructions and environments
 - [TESTING.md](docs/TESTING.md) - Testing strategies and procedures
 - [TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) - Common issues and solutions
-- [CLAUDE.md](docs/CLAUDE.md) - Claude Desktop integration details
+- [Claude Desktop guide](docs/claude-desktop.md) - Claude Desktop integration details
 - [FAQ.md](docs/FAQ.md) - Frequently asked questions
 - [CONTRIBUTING.md](docs/CONTRIBUTING.md) - Contribution guidelines
 
@@ -135,7 +135,7 @@ The MCP server supports two transport methods:
 - **STDIO Transport**: Used by Claude Desktop for local development (default)
 - **HTTP/SSE Transport**: Used for Cloud Foundry deployments to enable remote access via HTTP
 
-For Claude Desktop integration instructions, see [CLAUDE.md](docs/CLAUDE.md).
+For Claude Desktop integration instructions, see [Claude Desktop guide](docs/claude-desktop.md).
 
 For HTTP/SSE transport configuration, see [MCP_SSE.md](docs/MCP_SSE.md).
 

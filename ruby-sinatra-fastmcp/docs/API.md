@@ -303,7 +303,7 @@ curl "http://localhost:4567/api/future-schedules?date=2025-05-15&iataCode=LHR&ty
 
 ## MCP Integration
 
-The API also exposes an MCP endpoint at `/mcp` that allows AI models like Claude to interact with the application. See the [CLAUDE.md](CLAUDE.md) document for more information on MCP integration.
+The API also exposes an MCP endpoint at `/mcp` that allows AI models like Claude to interact with the application. See the [Claude Desktop guide](claude-desktop.md) document for more information on MCP integration.
 
 ## API Implementation
 
